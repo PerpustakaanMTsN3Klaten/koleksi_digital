@@ -1,0 +1,683 @@
+﻿{
+	"network": {
+		"items": [
+			{
+				"id": 1,
+				"label": "akses dan pemanfaatan sumber informasi",
+				"x": 1.5305,
+				"y": -0.0083,
+				"cluster": 4,
+				"weights": {
+					"Links": 2.0000,
+					"Total link strength": 5.0000,
+					"Occurrences": 8.0000
+				},
+				"scores": {
+					"Avg. pub. year": 2017.5000
+				}
+			},
+			{
+				"id": 2,
+				"label": "dinamika organisasi dan keilmuan perpustakaan",
+				"x": 0.1252,
+				"y": -0.0004,
+				"cluster": 2,
+				"weights": {
+					"Links": 4.0000,
+					"Total link strength": 52.0000,
+					"Occurrences": 31.0000
+				},
+				"scores": {
+					"Avg. pub. year": 2019.8065
+				}
+			},
+			{
+				"id": 3,
+				"label": "evaluasi koleksi perpustakaan",
+				"x": 1.3731,
+				"y": 0.0010,
+				"cluster": 4,
+				"weights": {
+					"Links": 6.0000,
+					"Total link strength": 56.0000,
+					"Occurrences": 24.0000
+				},
+				"scores": {
+					"Avg. pub. year": 2016.2083
+				}
+			},
+			{
+				"id": 4,
+				"label": "evaluasi kualitas layanan perpustakaan",
+				"x": 1.1832,
+				"y": -0.0032,
+				"cluster": 3,
+				"weights": {
+					"Links": 5.0000,
+					"Total link strength": 87.0000,
+					"Occurrences": 44.0000
+				},
+				"scores": {
+					"Avg. pub. year": 2017.8182
+				}
+			},
+			{
+				"id": 5,
+				"label": "evaluasi kualitas sistem layanan perpustakaan",
+				"x": 1.0753,
+				"y": -0.0489,
+				"cluster": 3,
+				"weights": {
+					"Links": 5.0000,
+					"Total link strength": 108.0000,
+					"Occurrences": 44.0000
+				},
+				"scores": {
+					"Avg. pub. year": 2017.7500
+				}
+			},
+			{
+				"id": 6,
+				"label": "gerakan literasi dan pembelajaran masyarakat",
+				"x": -0.7833,
+				"y": -0.0663,
+				"cluster": 1,
+				"weights": {
+					"Links": 7.0000,
+					"Total link strength": 19.0000,
+					"Occurrences": 14.0000
+				},
+				"scores": {
+					"Avg. pub. year": 2020.5000
+				}
+			},
+			{
+				"id": 7,
+				"label": "inovasi dan transformasi perpustakaan",
+				"x": -0.4460,
+				"y": -0.0009,
+				"cluster": 2,
+				"weights": {
+					"Links": 5.0000,
+					"Total link strength": 16.0000,
+					"Occurrences": 16.0000
+				},
+				"scores": {
+					"Avg. pub. year": 2019.5625
+				}
+			},
+			{
+				"id": 8,
+				"label": "kajian media dan informasi",
+				"x": -0.5946,
+				"y": -0.1079,
+				"cluster": 1,
+				"weights": {
+					"Links": 6.0000,
+					"Total link strength": 18.0000,
+					"Occurrences": 15.0000
+				},
+				"scores": {
+					"Avg. pub. year": 2021.0667
+				}
+			},
+			{
+				"id": 9,
+				"label": "kebutuhan dan perilaku informasi",
+				"x": 1.0781,
+				"y": 0.0537,
+				"cluster": 3,
+				"weights": {
+					"Links": 5.0000,
+					"Total link strength": 96.0000,
+					"Occurrences": 36.0000
+				},
+				"scores": {
+					"Avg. pub. year": 2017.8333
+				}
+			},
+			{
+				"id": 10,
+				"label": "kinerja dan manajemen sdm perpustakaan",
+				"x": 0.4592,
+				"y": -0.0002,
+				"cluster": 2,
+				"weights": {
+					"Links": 7.0000,
+					"Total link strength": 63.0000,
+					"Occurrences": 41.0000
+				},
+				"scores": {
+					"Avg. pub. year": 2018.3659
+				}
+			},
+			{
+				"id": 11,
+				"label": "kompetensi dan pengembangan tenaga perpustakaan",
+				"x": -0.7632,
+				"y": 0.2022,
+				"cluster": 1,
+				"weights": {
+					"Links": 3.0000,
+					"Total link strength": 10.0000,
+					"Occurrences": 13.0000
+				},
+				"scores": {
+					"Avg. pub. year": 2019.5385
+				}
+			},
+			{
+				"id": 12,
+				"label": "komunikasi dan pengembangan layanan perpustakaan",
+				"x": -0.2964,
+				"y": -0.0013,
+				"cluster": 2,
+				"weights": {
+					"Links": 8.0000,
+					"Total link strength": 35.0000,
+					"Occurrences": 24.0000
+				},
+				"scores": {
+					"Avg. pub. year": 2019.6667
+				}
+			},
+			{
+				"id": 13,
+				"label": "literasi dan pelestarian pengetahuan lokal",
+				"x": -0.7005,
+				"y": -0.0738,
+				"cluster": 1,
+				"weights": {
+					"Links": 6.0000,
+					"Total link strength": 13.0000,
+					"Occurrences": 14.0000
+				},
+				"scores": {
+					"Avg. pub. year": 2023.9286
+				}
+			},
+			{
+				"id": 14,
+				"label": "literasi dan pemberdayaan masyarakat",
+				"x": -0.7882,
+				"y": 0.0793,
+				"cluster": 1,
+				"weights": {
+					"Links": 6.0000,
+					"Total link strength": 14.0000,
+					"Occurrences": 11.0000
+				},
+				"scores": {
+					"Avg. pub. year": 2023.2727
+				}
+			},
+			{
+				"id": 15,
+				"label": "literasi dan peran sosial",
+				"x": -0.7406,
+				"y": -0.1281,
+				"cluster": 1,
+				"weights": {
+					"Links": 6.0000,
+					"Total link strength": 18.0000,
+					"Occurrences": 12.0000
+				},
+				"scores": {
+					"Avg. pub. year": 2020.8333
+				}
+			},
+			{
+				"id": 16,
+				"label": "literasi informasi dan fenomena beragama",
+				"x": -0.6674,
+				"y": -0.1424,
+				"cluster": 1,
+				"weights": {
+					"Links": 4.0000,
+					"Total link strength": 14.0000,
+					"Occurrences": 12.0000
+				},
+				"scores": {
+					"Avg. pub. year": 2021.5000
+				}
+			},
+			{
+				"id": 17,
+				"label": "manajemen perpustakaan: strategi dan pengembangan",
+				"x": -0.7239,
+				"y": 0.1505,
+				"cluster": 1,
+				"weights": {
+					"Links": 7.0000,
+					"Total link strength": 30.0000,
+					"Occurrences": 24.0000
+				},
+				"scores": {
+					"Avg. pub. year": 2019.1667
+				}
+			},
+			{
+				"id": 18,
+				"label": "penerapan dan penerimaan teknologi informasi perpustakaan",
+				"x": 1.5312,
+				"y": 0.0112,
+				"cluster": 4,
+				"weights": {
+					"Links": 2.0000,
+					"Total link strength": 5.0000,
+					"Occurrences": 8.0000
+				},
+				"scores": {
+					"Avg. pub. year": 2016.8750
+				}
+			},
+			{
+				"id": 19,
+				"label": "pengembangan dan pengelolaan perpustakaan digital",
+				"x": -0.6626,
+				"y": 0.1374,
+				"cluster": 1,
+				"weights": {
+					"Links": 6.0000,
+					"Total link strength": 19.0000,
+					"Occurrences": 16.0000
+				},
+				"scores": {
+					"Avg. pub. year": 2017.6875
+				}
+			},
+			{
+				"id": 20,
+				"label": "pengembangan ekosistem literasi anak",
+				"x": -0.8077,
+				"y": -0.1070,
+				"cluster": 1,
+				"weights": {
+					"Links": 4.0000,
+					"Total link strength": 6.0000,
+					"Occurrences": 7.0000
+				},
+				"scores": {
+					"Avg. pub. year": 2023.2857
+				}
+			},
+			{
+				"id": 21,
+				"label": "pengembangan perpustakaan berbasis inklusi sosial",
+				"x": -0.8213,
+				"y": -0.0037,
+				"cluster": 1,
+				"weights": {
+					"Links": 5.0000,
+					"Total link strength": 13.0000,
+					"Occurrences": 14.0000
+				},
+				"scores": {
+					"Avg. pub. year": 2022.0714
+				}
+			},
+			{
+				"id": 22,
+				"label": "pengembangan profesional pustakawan",
+				"x": 0.1872,
+				"y": -0.0008,
+				"cluster": 2,
+				"weights": {
+					"Links": 4.0000,
+					"Total link strength": 55.0000,
+					"Occurrences": 36.0000
+				},
+				"scores": {
+					"Avg. pub. year": 2019.3056
+				}
+			},
+			{
+				"id": 23,
+				"label": "persepsi pemustaka terhadap layanan perpustakaan",
+				"x": 0.9008,
+				"y": -0.0004,
+				"cluster": 3,
+				"weights": {
+					"Links": 7.0000,
+					"Total link strength": 86.0000,
+					"Occurrences": 46.0000
+				},
+				"scores": {
+					"Avg. pub. year": 2018.6739
+				}
+			},
+			{
+				"id": 24,
+				"label": "preservasi koleksi",
+				"x": -0.6481,
+				"y": 0.0581,
+				"cluster": 1,
+				"weights": {
+					"Links": 6.0000,
+					"Total link strength": 14.0000,
+					"Occurrences": 13.0000
+				},
+				"scores": {
+					"Avg. pub. year": 2018.6923
+				}
+			}
+		],
+		"links": [
+			{
+				"source_id": 1,
+				"target_id": 3,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 18,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 10,
+				"strength": 15.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 12,
+				"strength": 9.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 22,
+				"strength": 26.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 23,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 3,
+				"target_id": 4,
+				"strength": 16.0000
+			},
+			{
+				"source_id": 3,
+				"target_id": 5,
+				"strength": 16.0000
+			},
+			{
+				"source_id": 3,
+				"target_id": 9,
+				"strength": 14.0000
+			},
+			{
+				"source_id": 3,
+				"target_id": 18,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 3,
+				"target_id": 23,
+				"strength": 6.0000
+			},
+			{
+				"source_id": 4,
+				"target_id": 5,
+				"strength": 29.0000
+			},
+			{
+				"source_id": 4,
+				"target_id": 9,
+				"strength": 24.0000
+			},
+			{
+				"source_id": 4,
+				"target_id": 10,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 4,
+				"target_id": 23,
+				"strength": 16.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 9,
+				"strength": 30.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 10,
+				"strength": 8.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 23,
+				"strength": 25.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 8,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 13,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 14,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 15,
+				"strength": 5.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 16,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 20,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 21,
+				"strength": 5.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 8,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 12,
+				"strength": 10.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 17,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 19,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 24,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 8,
+				"target_id": 12,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 8,
+				"target_id": 13,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 8,
+				"target_id": 15,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 8,
+				"target_id": 16,
+				"strength": 6.0000
+			},
+			{
+				"source_id": 9,
+				"target_id": 10,
+				"strength": 7.0000
+			},
+			{
+				"source_id": 9,
+				"target_id": 23,
+				"strength": 21.0000
+			},
+			{
+				"source_id": 10,
+				"target_id": 12,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 10,
+				"target_id": 22,
+				"strength": 17.0000
+			},
+			{
+				"source_id": 10,
+				"target_id": 23,
+				"strength": 13.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 14,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 17,
+				"strength": 8.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 19,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 12,
+				"target_id": 17,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 12,
+				"target_id": 19,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 12,
+				"target_id": 22,
+				"strength": 9.0000
+			},
+			{
+				"source_id": 12,
+				"target_id": 24,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 13,
+				"target_id": 15,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 13,
+				"target_id": 16,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 13,
+				"target_id": 20,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 13,
+				"target_id": 24,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 14,
+				"target_id": 17,
+				"strength": 4.0000
+			},
+			{
+				"source_id": 14,
+				"target_id": 19,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 14,
+				"target_id": 21,
+				"strength": 4.0000
+			},
+			{
+				"source_id": 14,
+				"target_id": 24,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 16,
+				"strength": 4.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 20,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 21,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 17,
+				"target_id": 19,
+				"strength": 10.0000
+			},
+			{
+				"source_id": 17,
+				"target_id": 21,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 17,
+				"target_id": 24,
+				"strength": 4.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 24,
+				"strength": 4.0000
+			},
+			{
+				"source_id": 20,
+				"target_id": 21,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 22,
+				"target_id": 23,
+				"strength": 3.0000
+			}
+		]
+	}
+}
